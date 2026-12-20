@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, DragEvent } from "react";
-import { Upload, FileText, Image, X, ClipboardPaste } from "lucide-react";
+import { Upload, FileText, Image as ImageIcon, X, ClipboardPaste } from "lucide-react";
 
 export default function UploadPanel({
   onContentChange,
@@ -184,7 +184,7 @@ export default function UploadPanel({
                 className="flex items-center gap-2 px-3 py-2 bg-surface-1 rounded-lg border border-surface-2"
               >
                 {name.match(/\.(png|jpg|jpeg|gif|webp)$/i) ? (
-                  <Image size={14} className="text-brand-500 shrink-0" />
+                  <ImageIcon size={14} className="text-brand-500 shrink-0" />
                 ) : (
                   <FileText size={14} className="text-brand-500 shrink-0" />
                 )}

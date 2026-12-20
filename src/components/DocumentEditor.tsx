@@ -347,7 +347,7 @@ ${bodyHTML}
                   key={action.key}
                   onClick={() => handleAIAction(action.key)}
                   disabled={refining}
-                  title={`${action.desc}${getSelectedText() ? " (selected text)" : " (full doc)"}`}
+                  title={`${action.desc} (selected text, or the full doc)`}
                   className="px-2.5 py-1 text-[0.7rem] font-medium text-ink-2 hover:text-brand-700
                              hover:bg-brand-50 rounded-md transition-colors disabled:opacity-40 flex items-center gap-1"
                 >
